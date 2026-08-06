@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_move_decimal_dot",
+  "source_file": "move_decimal_dot.sas",
+  "source_blob_sha": "92f01265d74d8f50051ad1a7ebb23d466b2f4822",
+  "source_commit": "0205ed83749ce2f450be2029878a004cc1af5581",
+  "notes": "Script is fully self-contained (inline DATA step literals, no external libnames/paths). Ran verbatim except for one addition: a trailing PROC PRINT of x2(a, b) so the regex-based decimal-shift result is observable in the run's listing output, since the original script builds the result dataset but never prints it. Verified output matches the README's worked examples exactly (6.5->65, 15959.29->159592.9, 3->30)."
+}
